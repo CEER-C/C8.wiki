@@ -100,3 +100,28 @@
                      =0.10575
                      =0.10575/0.098
                      =1.07 kg-cm
+
+### POWER CALCULATION:
+     
+|5v|Quantity| Current| Total     |
+|--|--------|--------|-----------|
+|Arduino mega 2560|1|400 mA|400*1.5=600mA                      =0.6 A|
+|Servo motor (SG90S)|3|270 mA| 270 *3 *1.5=1215 mA                   =1.215 A|
+
+  v=5V
+  I= 0.6+1.215=1.815A
+  P=V*I
+   =5*1.815
+   =9.075 W
+
+|12v|Quantity| Current| Total     |
+|---|--------|--------|-----------|
+|DC motor|1|300 mA|300*1*1.5=450 mA        =0.450A|
+
+   v=12 V
+   I=0.450 A
+   P=12*0.450
+    =5.4 W
+
+  * We use 5v ,2A adapter for servo motors(SG90s)and 12v,1A adapter for Dc motor.
+
