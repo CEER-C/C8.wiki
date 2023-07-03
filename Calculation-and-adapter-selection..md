@@ -107,10 +107,13 @@
 |--|--------|--------|-----------|
 |Arduino mega 2560|1|400 mA|400*1.2=4800mA                      =0.48 A|
 |Servo motor (SG90S)|3|270 mA| 220 *3 *1.2=792 mA                   =0.792 A|
-
+ 
   v=5V
+
   I= 0.0.48+0.792=1.272A
+
   P=V*I
+
    =5*1.272
    =6.36 W
 
@@ -119,8 +122,11 @@
 |DC motor|1|300 mA|300*1*1.2=360 mA        =0.360A|
 
    v=12 V
+
    I=0.360A
+
    P=12*0.360
+
     =4.32 W
 
   * We use 5v ,2A adapter for servo motors(SG90s)and 12v,1A adapter for Dc motor.
