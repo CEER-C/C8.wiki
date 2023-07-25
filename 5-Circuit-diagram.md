@@ -1,1 +1,3 @@
-![image](https://github.com/CEER-C/C8/assets/133896471/c6b2534e-418b-4184-9ef3-3dd4e056b164)
+
+![circuit_connection](https://github.com/CEER-C/C8/assets/131232727/7a64ccde-d1a5-4ad0-8455-bc1103867b8a)
+
