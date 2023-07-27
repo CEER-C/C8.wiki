@@ -1,4 +1,4 @@
-# Embodied energy calculation
+
 
 |*SI.NO|**Consumables|**Length(m)**|**Width(m)**|**Thickness(m)**|**Volume(m^3)**|**Weight(kg)**|**Quantity|**Total Volume(m^3)**|**Total weight(kg)**|**Unit embodied energy MJ/m^3|**Unit embodied energy MJ/KG|**Total embodied energy*|
 |------|-----------|-------------|---------|----------|-----------|----------|-----------|-----------|-----------|-----------|----------|---------|
